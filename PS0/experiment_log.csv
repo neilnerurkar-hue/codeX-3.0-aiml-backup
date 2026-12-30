@@ -1,0 +1,7 @@
+run,notes,learning_rate,batch_size,epochs,optimizer,dropout,l2,base_filters,num_blocks,dense_units,augment,use_lr_schedule,patience,train_acc,val_acc,val_loss,gap,best_epoch,epochs_run,minutes,params
+1,"Baseline, nothing tuned",0.001,64,25,adam,0.25,0.0,32,3,256,False,False,6,0.6954,0.5291,1.5684,0.1663,22,25,2.9,326516
+2,Exp 2: Enable data augmentation (augment=True),0.001,64,25,adam,0.25,0.0,32,3,256,True,False,6,0.4484,0.4027,1.8623,0.0457,12,18,2.2,326516
+3,"Exp 3: Baseline + LR schedule (epochs=30, patience=8)",0.001,64,30,adam,0.25,0.0,32,3,256,False,True,8,0.5751,0.5075,1.5574,0.0676,26,30,2.9,326516
+4,Exp 4: LR schedule + lower dropout (0.15),0.001,64,30,adam,0.15,0.0,32,3,256,False,True,8,0.667,0.5258,1.5349,0.1412,25,30,2.9,326516
+5,Exp 5: Switch optimizer to AdamW,0.001,64,30,adamw,0.15,0.0,32,3,256,False,True,8,0.6693,0.5408,1.5223,0.1285,30,30,2.4,326516
+6,Exp 6: Smaller batch size (32) with AdamW + LR schedule,0.001,32,30,adamw,0.15,0.0,32,3,256,False,True,8,0.8069,0.609,1.3162,0.1979,29,30,3.1,326516

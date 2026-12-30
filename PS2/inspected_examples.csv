@@ -1,0 +1,4 @@
+Example,Episode,Query File,True Label,Predicted Label,Correct?,Query BG,True Class Support BG,Pred Class Support BG,Shortcut Match?,Centroid (Hz),RMS,Support Set
+1,1,chainsaw-footsteps_alpha=-0.0001221115526277572_loop=1_id=17.wav,chainsaw,crow,False,footsteps,crying_baby,thunderstorm,False,1979.1,0.0761,"chainsaw (bg=crying_baby), coughing+cough (bg=wind), crow (bg=thunderstorm)"
+2,1,coughing+cough-water_drops_alpha=-1.5491581507376395e-05_loop=1_id=32.wav,coughing+cough,chainsaw,False,water_drops,wind,crying_baby,False,2872.2,0.0281,"chainsaw (bg=crying_baby), coughing+cough (bg=wind), crow (bg=thunderstorm)"
+3,1,crow-rain_alpha=1.5157755797190475e-06_loop=1_id=37.wav,crow,crow,True,rain,thunderstorm,thunderstorm,False,2195.5,0.1303,"chainsaw (bg=crying_baby), coughing+cough (bg=wind), crow (bg=thunderstorm)"

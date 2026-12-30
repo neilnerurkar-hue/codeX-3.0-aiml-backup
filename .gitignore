@@ -1,0 +1,8 @@
+# Do not commit downloaded datasets or large model binaries
+PS1/data/
+PS2/spuraudio/
+*.keras
+*.h5
+__pycache__/
+.ipynb_checkpoints/
+.venv/
